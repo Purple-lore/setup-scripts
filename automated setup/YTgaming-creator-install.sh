@@ -1,12 +1,10 @@
 #!/bin/bash
 sudo apt update && sudo apt upgrade -y
 
-sudo apt install -y \
+sudo snap install \
 kdenlive \
 obs-studio \
 steam \
-librewolf \
 discord \
 krita \
 audacity \
-easyeffects
